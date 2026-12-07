@@ -656,9 +656,12 @@ private fun CraftRangeLineChart(
                 )
             }
 
+            val showAllDots = coords.size <= 30
             coords.forEachIndexed { idx, pt ->
                 val isSelected = idx == selectedIndex
                 val isLast = idx == coords.lastIndex && selectedIndex == null
+                val isFirst = idx == 0
+                if (!showAllDots && !isSelected && !isLast && !isFirst) return@forEachIndexed
                 val outerR = when {
                     isSelected -> 6.5.dp.toPx()
                     isLast -> 5.dp.toPx()

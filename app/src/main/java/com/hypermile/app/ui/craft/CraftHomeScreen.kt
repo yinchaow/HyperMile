@@ -697,69 +697,68 @@ fun LedgerMetricsRow(
                 color = textColor,
                 maxLines = 1
             )
-            return@Row
-        }
-
-        if (energy != null) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(2.dp)
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.Bolt,
-                    contentDescription = "充电量",
-                    tint = iconTint,
-                    modifier = Modifier.size(13.dp)
-                )
-                Text(
-                    text = "${Formatters.formatDecimal(energy, 1)}kWh",
-                    fontSize = 12.sp,
-                    color = textColor,
-                    style = TextStyle(fontFeatureSettings = "tnum"),
-                    maxLines = 1
-                )
+        } else {
+            if (energy != null) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Bolt,
+                        contentDescription = "充电量",
+                        tint = iconTint,
+                        modifier = Modifier.size(13.dp)
+                    )
+                    Text(
+                        text = "${Formatters.formatDecimal(energy, 1)}kWh",
+                        fontSize = 12.sp,
+                        color = textColor,
+                        style = TextStyle(fontFeatureSettings = "tnum"),
+                        maxLines = 1
+                    )
+                }
             }
-        }
 
-        if (fullRange != null) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(2.dp)
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.BatteryChargingFull,
-                    contentDescription = "续航",
-                    tint = iconTint,
-                    modifier = Modifier.size(13.dp)
-                )
-                Text(
-                    text = "${fullRange}km",
-                    fontSize = 12.sp,
-                    color = textColor,
-                    style = TextStyle(fontFeatureSettings = "tnum"),
-                    maxLines = 1
-                )
+            if (fullRange != null) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.BatteryChargingFull,
+                        contentDescription = "续航",
+                        tint = iconTint,
+                        modifier = Modifier.size(13.dp)
+                    )
+                    Text(
+                        text = "${fullRange}km",
+                        fontSize = 12.sp,
+                        color = textColor,
+                        style = TextStyle(fontFeatureSettings = "tnum"),
+                        maxLines = 1
+                    )
+                }
             }
-        }
 
-        if (parking != null) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(2.dp)
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.LocalParking,
-                    contentDescription = "停车费",
-                    tint = iconTint,
-                    modifier = Modifier.size(13.dp)
-                )
-                Text(
-                    text = "¥${Formatters.formatDecimal(parking, 1)}",
-                    fontSize = 12.sp,
-                    color = textColor,
-                    style = TextStyle(fontFeatureSettings = "tnum"),
-                    maxLines = 1
-                )
+            if (parking != null) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.LocalParking,
+                        contentDescription = "停车费",
+                        tint = iconTint,
+                        modifier = Modifier.size(13.dp)
+                    )
+                    Text(
+                        text = "¥${Formatters.formatDecimal(parking, 1)}",
+                        fontSize = 12.sp,
+                        color = textColor,
+                        style = TextStyle(fontFeatureSettings = "tnum"),
+                        maxLines = 1
+                    )
+                }
             }
         }
     }

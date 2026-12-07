@@ -636,8 +636,11 @@ private fun RangeLineChart(
                 )
             }
 
+            val showAllDots = coords.size <= 30
             coords.forEachIndexed { idx, pt ->
                 val isSelected = idx == selectedIndex
+                val isEndpoint = idx == 0 || idx == coords.lastIndex
+                if (!showAllDots && !isSelected && !isEndpoint) return@forEachIndexed
                 drawCircle(color = lineColor, radius = if (isSelected) 6.5.dp.toPx() else 4.dp.toPx(), center = pt)
                 drawCircle(color = surfaceColor, radius = if (isSelected) 3.dp.toPx() else 1.8.dp.toPx(), center = pt)
             }
