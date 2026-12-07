@@ -109,28 +109,27 @@ fun HomeScreen(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Column(modifier = Modifier.weight(1f)) {
+                Row(
+                    modifier = Modifier.weight(1f),
+                    verticalAlignment = Alignment.Bottom,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     Text(
                         text = "曜程",
                         style = MaterialTheme.typography.displaySmall,
-                        color = p.textPrimary
+                        color = p.textPrimary,
+                        maxLines = 1
                     )
-                    Spacer(modifier = Modifier.height(2.dp))
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Box(
-                            modifier = Modifier
-                                .size(6.dp)
-                                .clip(CircleShape)
-                                .background(p.accent)
-                        )
-                        Spacer(modifier = Modifier.width(6.dp))
-                        Text(
-                            text = "HyperMile",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = p.textSecondary,
-                            letterSpacing = 1.6.sp
-                        )
-                    }
+                    Text(
+                        text = "HyperMile",
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.Medium,
+                        color = p.textSecondary,
+                        letterSpacing = 0.6.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(bottom = 5.dp)
+                    )
                 }
 
                 val pillText = uiState.latestOdometerKm?.let { odo ->

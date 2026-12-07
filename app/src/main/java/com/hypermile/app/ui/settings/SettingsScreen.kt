@@ -115,22 +115,13 @@ fun SettingsScreen(
         verticalArrangement = Arrangement.spacedBy(20.dp)
     ) {
         item {
-            Column {
-                Text(
-                    text = "设置",
-                    fontSize = 26.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = p.textPrimary,
-                    letterSpacing = (-0.6).sp
-                )
-                Text(
-                    text = "曜程  HYPERMILE",
-                    fontSize = 11.5.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = p.textSecondary,
-                    letterSpacing = 1.6.sp
-                )
-            }
+            Text(
+                text = "设置",
+                fontSize = 26.sp,
+                fontWeight = FontWeight.Bold,
+                color = p.textPrimary,
+                letterSpacing = (-0.6).sp
+            )
         }
 
         // 0. UI Style Switcher (Classic vs Craft)

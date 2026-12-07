@@ -107,7 +107,7 @@ fun CraftSettingsScreen(
             .fillMaxSize()
             .background(p.background)
     ) {
-        CraftTopBar(title = "设置", subtitle = "曜程")
+        CraftTopBar(title = "设置")
 
         LazyColumn(
             modifier = Modifier.fillMaxSize(),

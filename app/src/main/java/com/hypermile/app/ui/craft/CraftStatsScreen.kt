@@ -86,7 +86,6 @@ fun CraftStatsScreen(
     ) {
         CraftTopBar(
             title = "费用与电耗统计",
-            subtitle = selectedPeriod.label,
             actionLabel = "+ 记一笔",
             onActionClick = onAddClick
         )
