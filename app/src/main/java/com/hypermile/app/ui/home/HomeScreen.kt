@@ -110,27 +110,27 @@ fun HomeScreen(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Column(modifier = Modifier.weight(1f)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Box(
-                            modifier = Modifier
-                                .size(7.dp)
-                                .clip(CircleShape)
-                                .background(p.accent)
-                        )
-                        Spacer(modifier = Modifier.width(7.dp))
-                        Text(
-                            text = "HYPERMILE",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = p.textSecondary,
-                            letterSpacing = 2.6.sp
-                        )
-                    }
-                    Spacer(modifier = Modifier.height(2.dp))
                     Text(
                         text = "曜程",
                         style = MaterialTheme.typography.displaySmall,
                         color = p.textPrimary
                     )
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(
+                            modifier = Modifier
+                                .size(6.dp)
+                                .clip(CircleShape)
+                                .background(p.accent)
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text(
+                            text = "HyperMile",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = p.textSecondary,
+                            letterSpacing = 1.6.sp
+                        )
+                    }
                 }
 
                 val pillText = uiState.latestOdometerKm?.let { odo ->

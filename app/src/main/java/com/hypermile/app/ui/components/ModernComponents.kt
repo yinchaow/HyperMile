@@ -644,11 +644,11 @@ fun DeveloperColophon(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            text = "曜程  HYPERMILE  v${BuildConfig.VERSION_NAME}",
+            text = "曜程  HyperMile  v${BuildConfig.VERSION_NAME}",
             fontSize = 12.sp,
             fontWeight = FontWeight.Medium,
             color = mutedColor,
-            letterSpacing = 1.2.sp
+            letterSpacing = 1.0.sp
         )
         Spacer(Modifier.height(4.dp))
         Row(

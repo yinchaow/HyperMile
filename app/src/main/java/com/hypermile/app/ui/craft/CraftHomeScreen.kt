@@ -106,11 +106,13 @@ fun CraftHomeScreen(
     ) {
         CraftTopBar(
             title = "曜程",
-            subtitle = uiState.latestOdometerKm?.let { "${Formatters.formatInt(it)} km" },
+            subtitle = "HyperMile",
             trailingContent = {
                 CraftScrollAwareTopAction(
                     showAddButton = showTopAddButton,
-                    vehicleName = vehicleName,
+                    vehicleName = uiState.latestOdometerKm?.let { odo ->
+                        "$vehicleName  ${Formatters.formatInt(odo)} km"
+                    } ?: vehicleName,
                     onVehicleClick = { showVehicleDialog = true },
                     onAddClick = onAddNormal
                 )
